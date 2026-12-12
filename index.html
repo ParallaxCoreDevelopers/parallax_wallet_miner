@@ -6,22 +6,32 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Website",
-  "@id": "https://paraplx.com",
-  "name": "Parallax (PLX)",
-  "alternateName": "Parallax PLX Wallet and miner",
-  "url": "https://paraplx.com",
-  "description": "Parallax PLX is a native cryptocurrency operating on its own independent blockchain.",
-  "additionalProperty": [
+  "@graph": [
     {
-      "@type": "PropertyValue",
-      "name": "Ticker Symbol",
-      "value": "PLX"
+      "@type": "WebSite",
+      "@id": "https://paraplx.com/website",
+      "url": "https://paraplx.com/",
+      "name": "Parallax (PLX)",
+      "alternateName": "Parallax PLX Wallet and Miner",
+      "description": "Parallax PLX is a native cryptocurrency operating on its own independent blockchain.",
+      "publisher": {
+        "@id": "https://paraplx.com/#organization"
+      }
     },
     {
-      "@type": "PropertyValue",
-      "name": "Consensus Algorithm",
-      "value": "Scrypt Proof-of-Work"
+      "@type": "Organization",
+      "@id": "https://paraplx.com/#organization",
+      "name": "Parallax (PLX)",
+      "alternateName": "Parallax Core Developers",
+      "url": "https://paraplx.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://paraplx.com/logo.png"
+      },
+      "description": "Parallax PLX is a native cryptocurrency operating on its own independent blockchain.",
+      "sameAs": [
+        "https://github.com/ParallaxCoreDevelopers"
+      ]
     }
   ]
 }
